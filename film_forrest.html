@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Форрест Гамп</title>
+</head>
+<body>
+<div class="product-page">
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Форрест Гамп</h1>
+
+    <a href="https://upload.wikimedia.org/wikipedia/ru/6/67/Forrest_Gump_poster.jpg" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/6/67/Forrest_Gump_poster.jpg"
+             alt="Постер фильма Форрест Гамп" width="200" height="300">
+    </a>
+
+    <h2>Описание</h2>
+
+    <p class="short-description">Трогательная драма-комедия Роберта Земекиса. Форрест Гамп — добросердечный человек с невысоким IQ — случайно оказывается участником ключевых событий американской истории второй половины XX века.</p>
+
+    <h2>Характеристики</h2>
+
+    <ul class="menu">
+        <li>Год выпуска: 1994</li>
+        <li>Жанр: Драма, Комедия</li>
+        <li>Режиссёр: Роберт Земекис</li>
+        <li>Страна: США</li>
+        <li>Длительность: 142 минуты</li>
+        <li>Рейтинг IMDb: 8.8</li>
+    </ul>
+
+    <h2>Подробное описание</h2>
+
+    <p class="full-description">«Форрест Гамп» — один из самых любимых фильмов в мире, завоевавший шесть премий «Оскар», включая лучший фильм. Том Хэнкс блестяще воплощает простодушного, но добросердечного Форреста, который, сам того не желая, оказывается рядом с великими событиями: войной во Вьетнаме, встречами с президентами, зарождением движения хиппи. Знаменитая фраза о коробке шоколадных конфет стала культурным феноменом.</p>
+
+</div>
+
+    <hr>
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

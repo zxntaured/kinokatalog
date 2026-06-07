@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Главная</title>
+</head>
+<body>
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1 class="site-title">КиноКаталог</h1>
+
+    <p class="welcome">Добро пожаловать в КиноКаталог! Здесь вы найдёте лучшие фильмы всех жанров — от классики до современных блокбастеров. Выбирайте, смотрите, наслаждайтесь!</p>
+
+    <hr>
+
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

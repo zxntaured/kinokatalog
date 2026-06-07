@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Начало</title>
+</head>
+<body>
+<div class="product-page">
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Начало</h1>
+
+    <a href="https://upload.wikimedia.org/wikipedia/ru/4/4e/Inception_%282010%29_theatrical_poster.jpg" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/4/4e/Inception_%282010%29_theatrical_poster.jpg"
+             alt="Постер фильма Начало" width="200" height="300">
+    </a>
+
+    <h2>Описание</h2>
+
+    <p class="short-description">Фантастический триллер Кристофера Нолана о профессиональном воре, способном проникать в сны людей. Ему предстоит выполнить невозможную миссию — не украсть идею, а внедрить её в чужое сознание.</p>
+
+    <h2>Характеристики</h2>
+
+    <ul class="menu">
+        <li>Год выпуска: 2010</li>
+        <li>Жанр: Фантастика, Триллер</li>
+        <li>Режиссёр: Кристофер Нолан</li>
+        <li>Страна: США, Великобритания</li>
+        <li>Длительность: 148 минут</li>
+        <li>Рейтинг IMDb: 8.8</li>
+    </ul>
+
+    <h2>Подробное описание</h2>
+
+    <p class="full-description">«Начало» — масштабный и интеллектуальный блокбастер, исследующий природу реальности и сновидений. Доминик Кобб в исполнении Леонардо ДиКаприо — специалист по краже идей из снов. Ему предлагают шанс вернуться домой к детям, если он сможет внедрить идею в разум наследника промышленной империи. Фильм предлагает зрителю несколько уровней реальности и захватывающие экшн-сцены. Финал фильма по сей день вызывает споры у зрителей по всему миру.</p>
+
+</div>
+
+    <hr>
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

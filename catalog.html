@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Каталог фильмов</title>
+</head>
+<body>
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Каталог фильмов</h1>
+
+    <div class="filter-section">
+        <h3>Фильтр по жанру:</h3>
+        <button class="filter-btn active" data-genre="all">Все</button>
+        <button class="filter-btn" data-genre="drama">Драма</button>
+        <button class="filter-btn" data-genre="scifi">Фантастика</button>
+        <button class="filter-btn" data-genre="thriller">Триллер</button>
+        <button class="filter-btn" data-genre="comedy">Комедия</button>
+
+        <h3>Фильтр по цене (&#8381;):</h3>
+        <input type="number" id="min-price" placeholder="Мин. цена" value="0">
+        <input type="number" id="max-price" placeholder="Макс. цена" value="1000">
+        <button id="apply-filter">Применить</button>
+        <button id="reset-filter">Сбросить</button>
+    </div>
+
+    <div id="products-container"></div>
+
+
+    <hr>
+
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

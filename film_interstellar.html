@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Интерстеллар</title>
+</head>
+<body>
+<div class="product-page">
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Интерстеллар</h1>
+
+    <a href="https://upload.wikimedia.org/wikipedia/ru/b/bc/Interstellar_film_poster.jpg" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/b/bc/Interstellar_film_poster.jpg"
+             alt="Постер фильма Интерстеллар" width="200" height="300">
+    </a>
+
+    <h2>Описание</h2>
+
+    <p class="short-description">Эпическая научная фантастика Кристофера Нолана о группе астронавтов, путешествующих через червоточину в поисках новой планеты для человечества на краю вымирания.</p>
+
+    <h2>Характеристики</h2>
+
+    <ul class="menu">
+        <li>Год выпуска: 2014</li>
+        <li>Жанр: Фантастика, Драма</li>
+        <li>Режиссёр: Кристофер Нолан</li>
+        <li>Страна: США, Великобритания</li>
+        <li>Длительность: 169 минут</li>
+        <li>Рейтинг IMDb: 8.7</li>
+    </ul>
+
+    <h2>Подробное описание</h2>
+
+    <p class="full-description">«Интерстеллар» — визуально ошеломляющий и эмоционально глубокий фильм о человеческой любви, времени и выживании. Фермер и бывший пилот Купер присоединяется к экспедиции через червоточину рядом с Сатурном, чтобы найти планету, пригодную для жизни. Фильм основан на реальных теориях физика Кипа Торна и достоверно изображает явления вроде гравитационного замедления времени. Сцена у планеты-океана и путешествие внутрь чёрной дыры Гаргантюа стали иконами современного кино.</p>
+
+</div>
+
+    <hr>
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

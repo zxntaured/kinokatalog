@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Матрица</title>
+</head>
+<body>
+<div class="product-page">
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Матрица</h1>
+
+    <a href="https://upload.wikimedia.org/wikipedia/ru/9/9b/The_Matrix_Poster.jpg" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/9/9b/The_Matrix_Poster.jpg"
+             alt="Постер фильма Матрица" width="200" height="300">
+    </a>
+
+    <h2>Описание</h2>
+
+    <p class="short-description">Революционный фантастический боевик сестёр Вачовски. Хакер Нео узнаёт, что привычная реальность — лишь симуляция, и присоединяется к борьбе против машин, поработивших человечество.</p>
+
+    <h2>Характеристики</h2>
+
+    <ul class="menu">
+        <li>Год выпуска: 1999</li>
+        <li>Жанр: Фантастика, Боевик</li>
+        <li>Режиссёр: Лана и Лилли Вачовски</li>
+        <li>Страна: США, Австралия</li>
+        <li>Длительность: 136 минут</li>
+        <li>Рейтинг IMDb: 8.7</li>
+    </ul>
+
+    <h2>Подробное описание</h2>
+
+    <p class="full-description">«Матрица» навсегда изменила жанр научной фантастики и кино в целом. Программист Томас Андерсон ведёт двойную жизнь: днём — офисный клерк, ночью — хакер по имени Нео. Таинственный Морфеус раскрывает ему правду: мир — это компьютерная симуляция, в которой люди служат источником энергии для машин. Фильм подарил кино технику «bullet time», поднял философские вопросы о природе реальности и свободной воли, получил четыре премии «Оскар».</p>
+
+</div>
+
+    <hr>
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

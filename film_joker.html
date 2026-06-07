@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Джокер</title>
+</head>
+<body>
+<div class="product-page">
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Джокер</h1>
+
+    <a href="https://upload.wikimedia.org/wikipedia/ru/e/e3/Joker_%282019_film%29_poster.jpg" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/e/e3/Joker_%282019_film%29_poster.jpg"
+             alt="Постер фильма Джокер" width="200" height="300">
+    </a>
+
+    <h2>Описание</h2>
+
+    <p class="short-description">Психологический триллер Тодда Филлипса о происхождении самого известного злодея DC — Джокера. Артур Флек — неудавшийся комик, постепенно теряющий рассудок в жестоком Готэм-Сити.</p>
+
+    <h2>Характеристики</h2>
+
+    <ul class="menu">
+        <li>Год выпуска: 2019</li>
+        <li>Жанр: Триллер, Драма</li>
+        <li>Режиссёр: Тодд Филлипс</li>
+        <li>Страна: США</li>
+        <li>Длительность: 122 минуты</li>
+        <li>Рейтинг IMDb: 8.4</li>
+    </ul>
+
+    <h2>Подробное описание</h2>
+
+    <p class="full-description">«Джокер» — смелое и провокационное исследование психического расстройства и социальной несправедливости. Хоакин Феникс дал одну из лучших актёрских работ десятилетия, воплотив Артура Флека — больного человека, которого общество отвергает на каждом шагу. Фильм погружает зрителя в постепенное превращение неудачника в символ хаоса. «Джокер» получил «Золотого льва» Венецианского кинофестиваля и премию «Оскар» за лучшую мужскую роль.</p>
+
+</div>
+
+    <hr>
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

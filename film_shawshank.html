@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>КиноКаталог — Побег из Шоушенка</title>
+</head>
+<body>
+<div class="product-page">
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог фильмов</a></li>
+        <li><a href="#" id="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Побег из Шоушенка</h1>
+
+    <a href="https://upload.wikimedia.org/wikipedia/ru/b/b7/Shawshank_redemption.jpg" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/b/b7/Shawshank_redemption.jpg"
+             alt="Постер фильма Побег из Шоушенка" width="200" height="300">
+    </a>
+
+    <h2>Описание</h2>
+
+    <p class="short-description">Культовая драма Фрэнка Дарабонта по рассказу Стивена Кинга. История банкира Энди Дюфрейна, несправедливо осуждённого за убийство жены. Фильм раскрывает силу человеческого духа, дружбы и надежды.</p>
+
+    <h2>Характеристики</h2>
+
+    <ul class="menu">
+        <li>Год выпуска: 1994</li>
+        <li>Жанр: Драма</li>
+        <li>Режиссёр: Фрэнк Дарабонт</li>
+        <li>Страна: США</li>
+        <li>Длительность: 142 минуты</li>
+        <li>Рейтинг IMDb: 9.3</li>
+    </ul>
+
+    <h2>Подробное описание</h2>
+
+    <p class="full-description">«Побег из Шоушенка» — один из величайших фильмов в истории кино. Главный герой Энди Дюфрейн, будучи невиновным, оказывается в суровой тюрьме Шоушенк. На протяжении почти двадцати лет он сохраняет надежду, помогает заключённым, создаёт библиотеку и в итоге находит путь к свободе. Фильм рассказывает о настоящей дружбе с Редом в исполнении Моргана Фримена и о том, что надежда — лучшее из того, что есть у человека.</p>
+
+</div>
+
+    <hr>
+    <p>&copy; Все права защищены</p>
+
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" style="display: none;">
+        <div class="cart-content">
+            <h2>Корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> &#8381;</strong>
+            </div>
+            <button id="checkout-btn">Оплатить</button>
+            <button id="clear-cart-btn">Очистить корзину</button>
+            <button id="close-cart">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>
